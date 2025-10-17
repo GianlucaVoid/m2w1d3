@@ -74,7 +74,7 @@ let name2 = 'Jonh';
 
 //let differenza = name1 !== name2;
 //let disuguaglianza  name1 == name2.toLowerCase();
-
+//DA FARSI SPIEGARE
 //console.log(differenza);
 console.log(name1 !== name2);
 //console.log(disuguaglianza);
